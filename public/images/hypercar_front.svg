@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#090d16" />
+  <!-- Technical grid backdrop -->
+  <defs>
+    <pattern id="secGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.5" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#secGrid)" />
+  
+  <text x="20" y="30" fill="#38bdf8" font-size="9" font-family="monospace" letter-spacing="1.5">FRONTAL SCHEMATIC: 01-A2</text>
+  <text x="380" y="30" fill="#64748b" font-size="9" font-family="monospace" text-anchor="end">WIDTH: 2040 MM</text>
+  
+  <!-- Symmetric vehicle front view -->
+  <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.85">
+    <!-- Ground line -->
+    <line x1="40" y1="210" x2="360" y2="210" stroke="#f43f5e" stroke-width="1" stroke-dasharray="4 2" />
+    
+    <!-- Left Tire -->
+    <rect x="52" y="150" width="36" height="60" rx="4" stroke-width="2" />
+    <line x1="60" y1="150" x2="60" y2="210" stroke-width="0.5" />
+    <line x1="70" y1="150" x2="70" y2="210" stroke-width="0.5" />
+    
+    <!-- Right Tire -->
+    <rect x="312" y="150" width="36" height="60" rx="4" stroke-width="2" />
+    <line x1="320" y1="150" x2="320" y2="210" stroke-width="0.5" />
+    <line x1="330" y1="150" x2="330" y2="210" stroke-width="0.5" />
+    
+    <!-- Front splitter/spoiler -->
+    <path d="M72,205 L328,205 L310,195 L90,195 Z" fill="#0f172a" stroke-width="2" />
+    
+    <!-- Main fuselage contour -->
+    <path d="M88,195 C90,170 110,150 140,142 C160,110 180,105 200,105 C220,105 240,110 260,142 C290,150 310,170 312,195" />
+    
+    <!-- Windshield dome -->
+    <path d="M142,142 C150,110 170,95 200,95 C230,95 250,110 258,142 Z" stroke="#fbbf24" stroke-width="1" />
+    
+    <!-- Distinctive Dual Headlights -->
+    <path d="M100,165 L125,172 L120,178 L95,172 Z" fill="#fff" opacity="0.9" />
+    <path d="M300,165 L275,172 L280,178 L305,172 Z" fill="#fff" opacity="0.9" />
+    
+    <!-- Center badge mount -->
+    <polygon points="200,150 204,158 196,158" fill="#fbbf24" stroke="none" />
+    
+    <!-- Ventilation air channels -->
+    <path d="M136,182 L150,195" />
+    <path d="M264,182 L250,195" />
+    <path d="M165,195 L235,195" />
+  </g>
+  
+  <!-- Technical callouts -->
+  <line x1="200" y1="10" x2="200" y2="230" stroke="#f43f5e" stroke-width="0.5" stroke-dasharray="5 5" />
+  <circle cx="200" cy="95" r="3" fill="#f43f5e" />
+  <text x="204" y="91" fill="#f43f5e" font-size="7" font-family="monospace">R-POINT Center</text>
+</svg>

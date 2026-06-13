@@ -1,0 +1,6 @@
+{
+  "name": "Neo Electric Explorer",
+  "description": "An ultra-premium electric supercar e-magazine and dynamic configurator showcase featuring the 2,000 HP Deus Hyperion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
