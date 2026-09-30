@@ -1,20 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Neo Electric Explorer — Supercar E-Magazine & Configurator
 
-# Run and deploy your AI Studio app
+An ultra-premium electric supercar e-magazine and dynamic configurator featuring the **2,000 HP Deus Hyperion** — editorial storytelling meets interactive vehicle configuration.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/83aab9e0-17b3-40d4-846e-7202a54f7be2
+- Dynamic supercar configurator
+- E-magazine style editorial sections
+- High-end automotive visual presentation
+- Interactive specs and variant exploration
+- Fully responsive experience
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React 19, TypeScript 5.8, Tailwind CSS 4, Motion, Lucide icons
+- **Build:** Vite 6
+- **Backend:** Express 4, Google Gemini AI integration
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js 18+
+
+### Installation
+
+```bash
+npm install
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```
+├── src/            # Application source
+├── public/         # Static assets
+├── assets/         # Design assets
+├── index.html      # HTML entry point
+└── package.json
+```
+
+## Links
+
+- Studio: https://sitora.org
+- GitHub: https://github.com/sitoraweb6-oss
+
+---
+
+Designed and built by [Sitora Web](https://sitora.org).
